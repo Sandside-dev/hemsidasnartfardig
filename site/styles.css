@@ -63,7 +63,7 @@ ul{list-style:none}
 .nav.is-open .nav__toggle-icon i:last-child{transform:translateY(-3px) rotate(-45deg)}
 
 .brand{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:600;letter-spacing:-.02em}
-.brand__mark{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.brand__mark{width:32px;height:24px;flex:none;display:block}
 
 /* Hero */
 .hero{position:relative;min-height:max(640px,100svh);display:flex;flex-direction:column;color:#fff;background:var(--dusk);overflow:hidden}

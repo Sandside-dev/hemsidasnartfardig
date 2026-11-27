@@ -65,10 +65,16 @@
     v.addEventListener('ended', () => { v.currentTime = 0; v.play().catch(() => {}); });
   });
 
-  /* Video: spela bara när den syns, aldrig vid reducerad rörelse */
+  /* Video: spela bara när den syns */
   $$('video').forEach((v) => {
-    if (reduced) { v.removeAttribute('autoplay'); v.pause(); return; }
-    new IntersectionObserver(([e]) => (e.isIntersecting ? v.play().catch(() => {}) : v.pause())).observe(v);
+    v.muted = true; v.defaultMuted = true; v.setAttribute('playsinline', '');
+    const start = () => v.play().catch(() => {});
+    ['pointerdown', 'touchstart', 'keydown', 'scroll'].forEach((ev) =>
+      addEventListener(ev, () => { if (v.paused && v.dataset.visible === '1') start(); }, { passive: true }));
+    v.addEventListener('loadeddata', () => { if (v.dataset.visible === '1') start(); });
+    v.addEventListener('ended', () => { v.currentTime = 0; start(); });
+    v.addEventListener('canplay', () => { if (v.paused && v.dataset.visible === '1') start(); });
+    new IntersectionObserver(([e]) => { v.dataset.visible = e.isIntersecting ? '1' : '0'; e.isIntersecting ? start() : v.pause(); }).observe(v);
   });
 
 })();
