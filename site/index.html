@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sandside UF — Chattbottar för företag</title>
+  <meta name="description" content="Sandside UF bygger AI-chattbottar som svarar era kunder dygnet runt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="product.css"><link rel="stylesheet" href="about.css"><link rel="stylesheet" href="chat.css"></head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a href="#top" class="brand" aria-label="Sandside UF, till toppen">
+        <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15.5c3.2-4.6 7.4-4.6 10 0s6.8 4.6 10 0" /><path d="M2 9.5c3.2-4.6 7.4-4.6 10 0s6.8 4.6 10 0" opacity=".45"/></svg>
+        <span>Sandside</span>
+      </a>
+      <div class="nav__menu" id="nav-menu" data-nav-menu>
+      <nav class="nav__links" aria-label="Huvudmeny">
+        <a href="#tjanster">Vad vi gör</a>
+        <a href="#teamet">Om oss</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn btn--ghost btn--sm" data-chat-open>Testa chattbotten</button>
+        <button class="btn btn--solid btn--sm" data-contact-open>Skriv till oss</button>
+      </div>
+      </div>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-nav-toggle>
+        <span data-nav-label>Meny</span><span class="nav__toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 1. HERO -->
+    <section class="hero" aria-label="Introduktion">
+      <video class="hero__media"  autoplay muted loop playsinline preload="auto"
+        poster="https://assets.mixkit.co/videos/4373/4373-thumb-1080-0.jpg">
+        <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3MbQy9VpyoVghxS8Wpj1quzb6IB/hf_20261126_211244_c2fa2b5d-ad37-4b96-8c47-bfec719c0f0c.mp4" type="video/mp4">
+      </video>
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__content wrap">
+        <p class="label hero__eyebrow hero-intro">Chattbottar för företag</p>
+        <h1 class="h1 hero-intro">Varje fråga<br>får ett svar.</h1>
+        <p class="hero__lede hero-intro">Färre återkommande frågor. Mer tid för ert företag. Vi bygger chattbotten som hjälper era kunder dygnet runt.</p>
+        <div class="hero__ctas hero-intro">
+          <button class="btn btn--light" data-chat-open>Testa chattbotten <span class="btn__arrow" aria-hidden="true">↗</span></button>
+          <button class="btn btn--ghost" data-contact-open>Skriv till oss</button>
+        </div>
+      </div>
+      <ul class="hero__band" aria-label="Kort om oss">
+        <li>Svarar dygnet runt</li>
+        <li>Svarar utifrån er information</li>
+        <li>Svenska och engelska</li>
+        <li>Byggd i Sverige</li>
+      </ul>
+    </section>
+
+    <section class="ss-services" id="tjanster" aria-labelledby="ss-services-title">
+      <div class="wrap">
+        <div class="ss-services__intro">
+          <div><p class="ss-eyebrow">Det här hjälper vi er med</p><h2 class="h2 reveal" id="ss-services-title">Er kunskap.<br>Kundens nästa steg.</h2></div>
+          <p>Vi bygger, testar och installerar er chattbot. Ni behöver ingen teknisk kunskap.</p>
+        </div>
+        <div class="ss-services__grid">
+          <article class="ss-service reveal">
+            <div class="ss-service__top"><span class="ss-eyebrow">01 / Tonen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></div>
+            <h3>Som ni.<br>I varje svar.</h3>
+            <p>Vi anpassar språk, ton och utseende efter ert företag.</p>
+            <button data-ask="Hur anpassar ni chattbottens ton?">Hitta er ton <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="ss-service reveal">
+            <div class="ss-service__top"><span class="ss-eyebrow">02 / Kunskapen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h5"/></svg></div>
+            <h3>Era uppgifter.<br>Tydliga svar.</h3>
+            <p>Svar utifrån era tjänster, priser och vanliga frågor. Ni granskar innehållet före start.</p>
+            <button data-ask="Vad behöver ni för att bygga vår chattbot?">Se vad som behövs <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="ss-service reveal">
+            <div class="ss-service__top"><span class="ss-eyebrow">03 / Hemsidan</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M12 12v5M9.5 14.5h5"/></svg></div>
+            <h3>Nära kunden.<br>På er hemsida.</h3>
+            <p>Vi installerar chatten på er hemsida och testar den tillsammans med er.</p>
+            <button data-ask="Hur lägger ni in chatten på vår hemsida?">Så kommer ni igång <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="ss-service reveal">
+            <div class="ss-service__top"><span class="ss-eyebrow">04 / Omtanken</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 9a8 8 0 0 0-13-5L4 7M4 3v4h4M4 15a8 8 0 0 0 13 5l3-3M20 21v-4h-4"/></svg></div>
+            <h3>Hjälp när<br>ni behöver den.</h3>
+            <p>Behöver ni hjälp efter leveransen? Vi erbjuder support vid behov, enligt överenskommelse.</p>
+            <button data-ask="Hur hjälper ni oss att förbättra svaren?">Fråga om support <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ss-product" id="sa-fungerar-det" aria-labelledby="ss-product-title" data-ss-product>
+      <div class="wrap">
+        <div class="ss-product__chapter"><span class="ss-eyebrow">En liten chatt. En enklare vardag.</span><span class="ss-eyebrow">Sandside / På hemsidan</span></div>
+        <div class="ss-product__panel">
+          <div class="ss-product__copy">
+            <p class="ss-eyebrow">Från fråga till nästa steg</p>
+            <h2 id="ss-product-title">Ett bra svar<br>tar kunden vidare.</h2>
+            <p>När kunden undrar ska svaret finnas nära. Chatten gör er information lättare att hitta — med er ton.</p>
+            <ol class="ss-product__steps" aria-label="Så fungerar ett svar">
+              <li><span>01</span><div><strong>Kunden frågar</strong><p>Med sina egna ord, på er hemsida.</p></div></li>
+              <li><span>02</span><div><strong>Er kunskap svarar</strong><p>Utifrån information ni har godkänt.</p></div></li>
+              <li><span>03</span><div><strong>Vägen vidare blir tydlig</strong><p>Till rätt sida eller kontakt med er.</p></div></li>
+            </ol>
+            <button class="ss-product__cta" data-chat-open>Prova Sandsides chatt <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="ss-product__demo">
+            <div class="ss-product__tabs" role="tablist" aria-label="Välj en exempelfråga">
+              <button role="tab" id="ss-tab-hours" aria-selected="true" aria-controls="ss-example" tabindex="0" data-ss-scenario="hours">Öppettider</button>
+              <button role="tab" id="ss-tab-price" aria-selected="false" aria-controls="ss-example" tabindex="-1" data-ss-scenario="price">Priser</button>
+              <button role="tab" id="ss-tab-booking" aria-selected="false" aria-controls="ss-example" tabindex="-1" data-ss-scenario="booking">Bokning</button>
+            </div>
+            <div class="ss-example" id="ss-example" role="tabpanel" aria-labelledby="ss-tab-hours" data-ss-stage="complete">
+              <div class="ss-example__head"><span class="ss-example__mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9c3-4 6-4 9 0s6 4 9 0M3 15c3-4 6-4 9 0s6 4 9 0"/></svg></span><div><p>Salong Eken</p><span>Illustrativt exempel</span></div><span class="ss-example__head-dot" aria-hidden="true"></span></div>
+              <div class="ss-example__conversation">
+                <div class="ss-example__question" data-ss-question>Hej! Har ni öppet på lördag?</div>
+                <div class="ss-example__reply-wrap">
+                  <div class="ss-example__typing" aria-hidden="true"><i></i><i></i><i></i><span>Skriver ett svar</span></div>
+                  <div class="ss-example__answer" data-ss-answer>Hej! Ja, på lördag har vi öppet 10–14. Du är varmt välkommen.</div>
+                </div>
+                <div class="ss-example__next"><span class="ss-eyebrow">Ett tydligt nästa steg</span><span class="ss-example__next-label"><span data-ss-next>Hitta till salongen</span><span aria-hidden="true">↗</span></span></div>
+              </div>
+              <div class="ss-example__source"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h7l3 3v13H5zM11 2v4h4M8 10h4M8 13h4"/></svg><div><span>Exempelunderlag</span><p data-ss-source>Hemsidan / Öppettider</p></div><span class="ss-example__check" aria-hidden="true">✓</span></div>
+            </div>
+            <div class="ss-product__caption"><p>Fiktiv salong. Förberedda exempelsvar.</p><button class="ss-product__pause" data-ss-pause aria-pressed="false" aria-label="Pausa exempelanimationen"><span data-ss-pause-icon aria-hidden="true">Ⅱ</span><span data-ss-pause-label>Pausa</span></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section about" id="teamet" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="about__heading reveal">
+          <p class="about__eyebrow">Människorna bakom Sandside</p>
+          <h2 class="h2" id="team-title">Fem elever.<br>Ett gemensamt driv.</h2>
+        </div>
+        <div class="about__layout">
+          <div class="about__studio reveal">
+            <div class="about__studio-top"><span>Sandside UF</span><span>Göteborg, Sverige</span></div>
+            <div class="about__symbol" aria-hidden="true">
+              <svg viewBox="0 0 420 390" fill="none">
+                <g class="about__petals" stroke="currentColor" stroke-width="1.5">
+                  <ellipse class="about__petal" cx="210" cy="133" rx="44" ry="98"/>
+                  <ellipse class="about__petal" cx="210" cy="133" rx="44" ry="98" transform="rotate(72 210 195)"/>
+                  <ellipse class="about__petal" cx="210" cy="133" rx="44" ry="98" transform="rotate(144 210 195)"/>
+                  <ellipse class="about__petal" cx="210" cy="133" rx="44" ry="98" transform="rotate(216 210 195)"/>
+                  <ellipse class="about__petal" cx="210" cy="133" rx="44" ry="98" transform="rotate(288 210 195)"/>
+                </g>
+                <circle cx="210" cy="195" r="25" fill="var(--sand)"/>
+                <path d="M197 198c3.8-5.5 8.8-5.5 13 0s9.2 5.5 13 0M197 191c3.8-5.5 8.8-5.5 13 0s9.2 5.5 13 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="about__studio-bottom"><p>Olika perspektiv.<br>Samma riktning.</p><span class="about__five" aria-label="Fem personer">05</span></div>
+          </div>
+          <div class="about__copy reveal">
+            <p class="about__intro">Vi är fem elever på Kitas i Göteborg. Med Sandside UF hjälper vi företag att frigöra tid för sina kunder.</p>
+            <p class="about__body">Vi sköter bygget, ni är med och formar svaren. Vår chattbot är redan live hos JC Trafikskola.</p>
+            <div class="about__principles">
+              <div class="about__principle"><span aria-hidden="true">01</span><div><h3>Först lär vi känna er.</h3><p>Vi tar reda på vilka frågor som tar er tid och vad kunderna behöver hjälp med.</p></div></div>
+              <div class="about__principle"><span aria-hidden="true">02</span><div><h3>Sedan testar vi tillsammans.</h3><p>Ni provar och granskar svaren innan chatten tas i bruk.</p></div></div>
+            </div>
+            <button class="about__contact" data-contact-open>Prata med oss <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+<div class="team-profiles" aria-label="Teamet"><article class="team-profile"><img src="https://images.pexels.com/photos/17675110/pexels-photo-17675110.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Tillfällig porträttbild från Pexels, inte Oscar Westdahl" loading="lazy"><h3>Oscar Westdahl</h3><p class="team-profile__role">VD & personal</p><p>Driver arbetet framåt och håller ihop teamet. Har erfarenhet av eget företagande.</p></article><article class="team-profile"><img src="https://images.pexels.com/photos/6211660/pexels-photo-6211660.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Tillfällig porträttbild från Pexels, inte Axel Larsson" loading="lazy"><h3>Axel Larsson</h3><p class="team-profile__role">Ekonomi</p><p>Ansvarar för budget och kalkyler. Bygger även våra tekniska lösningar.</p></article><article class="team-profile"><img src="https://images.pexels.com/photos/23938321/pexels-photo-23938321.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Tillfällig porträttbild från Pexels, inte Armin Madanee" loading="lazy"><h3>Armin Madanee</h3><p class="team-profile__role">Försäljning</p><p>Sköter kundkontakten och bygger lösningar. Har erfarenhet av kundbemötande.</p></article><article class="team-profile"><img src="https://images.pexels.com/photos/10812200/pexels-photo-10812200.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Tillfällig porträttbild från Pexels, inte William de Andrade" loading="lazy"><h3>William de Andrade</h3><p class="team-profile__role">Marknad & kommunikation</p><p>Ansvarar för hur vi syns och kommunicerar. Har fyra års erfarenhet som tennistränare.</p></article><article class="team-profile"><img src="https://images.pexels.com/photos/14681186/pexels-photo-14681186.jpeg?auto=compress&cs=tinysrgb&w=480" alt="Tillfällig porträttbild från Pexels, inte Eskil Frånlund" loading="lazy"><h3>Eskil Frånlund</h3><p class="team-profile__role">Produktion & hållbarhet</p><p>Ansvarar för byggprocess, kvalitet och inköp. Har erfarenhet av kundservice och försäljning.</p></article></div><p class="team-profile-note">Tillfälliga bilder från Pexels. Egna porträtt kommer.</p>      </div>
+    </section>
+    <section class="closing closing--new" id="kontakt" aria-labelledby="closing-title">
+      <video class="closing__media" autoplay muted loop playsinline preload="metadata" poster="https://assets.mixkit.co/videos/3428/3428-thumb-1080-0.jpg" aria-hidden="true">
+        <source src="https://d8j0ntlcm91z4.cloudfront.net/user_3MbQy9VpyoVghxS8Wpj1quzb6IB/hf_20261126_211249_6b2a91dc-dfa8-467a-b2ad-6853e2ecf057.mp4" type="video/mp4">
+      </video>
+      <div class="closing__scrim" aria-hidden="true"></div>
+      <div class="closing__inner wrap">
+        <p class="closing__eyebrow reveal">Ett samtal är en bra början</p>
+        <h2 class="h2 reveal" id="closing-title">Era kunder har frågor.<br>Vi hjälper er svara.</h2>
+        <p class="closing__lede reveal">Mejla eller ring oss. Vi pratar om era behov och går igenom priset på ett möte.</p>
+        <div class="closing__ctas reveal">
+          <button class="btn btn--light" data-contact-open>Skriv till oss <span aria-hidden="true">↗</span></button>
+          <button class="btn btn--ghost" data-chat-open>Testa chattbotten</button>
+        </div>
+      </div>
+      <p class="closing__note">Sandside UF · Göteborg</p>
+    </section>
+  </main>
+
+  <footer class="footer footer--new">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__identity">
+          <a href="#top" class="brand brand--dark" aria-label="Sandside UF, till toppen">
+            <svg class="brand__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 15.5c3.2-4.6 7.4-4.6 10 0s6.8 4.6 10 0"/><path d="M2 9.5c3.2-4.6 7.4-4.6 10 0s6.8 4.6 10 0" opacity=".45"/></svg>
+            <span>Sandside</span>
+          </a>
+          <p>Lite närmare era kunder.</p>
+        </div>
+        <nav class="footer__navigation" aria-label="Sidfotsmeny">
+          <p class="footer__label">Utforska</p>
+          <a href="#tjanster">Vad vi gör</a>
+          <a href="#teamet">Om oss</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+        <div class="footer__conversation">
+          <p class="footer__label">Låt oss prata</p><span>hej@sandside.example</span><span>07X-XXX XX XX</span><small>Kontaktuppgifter kommer.</small>
+          <button data-contact-open>Skriv till oss <span aria-hidden="true">↗</span></button>
+          <button data-chat-open>Testa chattbotten <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="footer__bottom"><p>© 2026 Sandside UF</p><p>Fem elever på Kitas. Byggt i Göteborg.</p><a href="#top">Till toppen <span aria-hidden="true">↑</span></a></div>
+    </div>
+  </footer>
+
+
+  <dialog class="sc-contact" data-contact-modal aria-labelledby="sc-contact-title" aria-describedby="sc-contact-intro" hidden inert>
+    <header class="sc-contact-head"><div><p class="sc-label">Nästa steg</p><h2 id="sc-contact-title">Låt oss börja med er.</h2></div><button class="sc-icon-button" type="button" data-contact-close aria-label="Stäng mötesunderlaget"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+    <p class="sc-contact-intro" id="sc-contact-intro">Kontakt: hej@sandside.example · 07X-XXX XX XX. Tillfälliga kontaktuppgifter – ersätts före publicering.</p>
+    <p class="sc-contact-note">Det här är ett lokalt utkast. Ingen mötesförfrågan skickas och inget möte bokas här.</p>
+    <form class="sc-contact-form" data-contact>
+      <div class="sc-field-row"><label class="sc-field"><span>Namn</span><input name="namn" autocomplete="name" maxlength="120" required></label><label class="sc-field"><span>Företag</span><input name="foretag" autocomplete="organization" maxlength="160" required></label></div>
+      <label class="sc-field"><span>E-post</span><input name="epost" type="email" autocomplete="email" maxlength="254" required></label>
+      <label class="sc-field"><span>Vad vill ni få hjälp med?</span><textarea name="meddelande" rows="3" placeholder="Till exempel vanliga kundfrågor, er hemsida eller vad ni vill hinna med." maxlength="4000" required></textarea></label>
+      <button class="sc-primary" type="submit">Skapa mötesunderlag <span aria-hidden="true">↗</span></button>
+    </form>
+    <section class="sc-draft" data-contact-result hidden inert aria-labelledby="sc-draft-title">
+      <h3 id="sc-draft-title" tabindex="-1">Ditt mötesunderlag</h3>
+      <p>Klart att kopiera. Ingenting har skickats.</p>
+      <label class="sc-sr-only" for="sc-draft-text">Mötesunderlag att kopiera</label><textarea id="sc-draft-text" data-contact-draft readonly rows="7"></textarea>
+      <button class="sc-primary" type="button" data-contact-copy>Kopiera underlaget</button>
+    </section>
+    <p class="sc-status" data-contact-status role="status" aria-live="polite"></p>
+  </dialog>
+  <!-- Fixed, non-modal demo chat. Available above every section. -->
+  <aside class="sc-chat" data-chat aria-label="Sandsides demochatt">
+    <button class="sc-pill" type="button" data-chat-open aria-controls="sandside-chat-panel" aria-expanded="false">
+      <span>Fråga Sandside</span><span class="sc-pill__hint">Testa vår chatt</span>
+      <span class="sc-send-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span>
+    </button>
+    <section class="sc-panel" id="sandside-chat-panel" role="dialog" aria-labelledby="sc-chat-title" hidden inert>
+      <header class="sc-head">
+        <div><p class="sc-label">En liten försmak</p><h2 id="sc-chat-title">Sandside</h2><p class="sc-sub">Frågor om er nästa chattbot.</p></div>
+        <button class="sc-icon-button" type="button" data-chat-close aria-label="Stäng chatten"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </header>
+      <p class="sc-disclosure">Demochatt med exempel på svar. Ingen person är ansluten och inget skickas till Sandside.</p>
+      <div class="sc-log" data-chat-log role="log" aria-label="Chattmeddelanden" aria-live="polite" aria-relevant="additions text" tabindex="0"></div>
+      <div class="sc-prompts" data-chat-chips aria-label="Förslag på frågor">
+        <button type="button" data-ask="Vad kostar en chattbot?">Vad kostar det?</button>
+        <button type="button" data-ask="Vad behöver ni från oss?">Vad behöver ni?</button>
+        <button type="button" data-ask="Vad kan chattbotten hjälpa till med?">Vad kan den göra?</button>
+      </div>
+      <div class="sc-chat-actions"><button type="button" data-contact-open>Förbered ett möte <span aria-hidden="true">↗</span></button><button type="button" data-chat-reset aria-label="Börja om chatten">Börja om</button></div>
+      <form class="sc-compose" data-chat-form>
+        <label class="sc-sr-only" for="sc-question">Din fråga till demochatten</label>
+        <input id="sc-question" name="q" placeholder="Skriv din fråga …" autocomplete="off" maxlength="1500" required>
+        <button class="sc-send-icon" type="submit" aria-label="Skicka fråga"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </form>
+    </section>
+  </aside>
+  <script src="main.js"></script>
+<script src="product.js"></script><script src="chat.js"></script></body>
+</html>
