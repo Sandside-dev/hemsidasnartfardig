@@ -1,0 +1,9 @@
+# Kopiera den här filen till .dev.vars och fyll i värdena. .dev.vars checkas aldrig in.
+# API-nyckeln skapar du på https://platform.claude.com under "API keys".
+# Det här är din egen, gemensamma nyckel. Den används för kunder som inte har lagt in en egen i adminpanelen.
+ANTHROPIC_API_KEY=
+# Ditt lösenord till adminpanelen (/admin). Det skyddar också kundernas sparade API-nycklar,
+# så byt det inte i onödan: då måste kunderna lägga in sina nycklar igen. Minst 20 slumpade tecken.
+ADMIN_TOKEN=
+# Tillåter chattfönstret på lokala testsidor.
+EXTRA_ORIGINS=http://localhost:8787,http://127.0.0.1:8787

@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Namnet blir en del av adressen: https://chatt.<ditt-konto>.workers.dev
+  "name": "chatt",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-11-01",
+
+  // Chattfönstrets fil (widget.js) och demosidan ligger i mappen public/.
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+
+  // Lagring för de inlästa sidorna och statistiken. Skapas automatiskt vid första publiceringen.
+  "kv_namespaces": [{ "binding": "KV", "id": "4bcf7ab8599a4cefb6238c77a5dd2895" }],
+
+  // Högst 8 frågor per minut från samma IP-adress.
+  "ratelimits": [{ "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 8, "period": 60 } }],
+
+  // Varannan minut läses nästa sida om hos nästa kund, i tur och ordning.
+  "triggers": { "crons": ["*/2 * * * *"] },
+
+  "observability": { "enabled": true },
+
+  // Vilken Claude-modell som svarar. API-nyckeln läggs in som hemlighet, inte här:
+  //   npx wrangler secret put ANTHROPIC_API_KEY
+  //   npx wrangler secret put ADMIN_TOKEN
+  "vars": { "ANTHROPIC_MODEL": "claude-sonnet-5-5" }
+}

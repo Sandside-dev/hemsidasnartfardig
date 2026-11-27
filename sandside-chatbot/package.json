@@ -1,0 +1,33 @@
+{
+  "name": "sandside-chatbot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI-chattassistent för Sandside (Cloudflare Worker + Claude API)",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "uppdatera": "node scripts/uppdatera-allt.mjs",
+    "kolla-sajt": "esbuild scripts/kolla-sajt.ts --bundle --platform=node --format=esm --log-level=warning --outfile=.wrangler/tmp/kolla-sajt.mjs && node .wrangler/tmp/kolla-sajt.mjs",
+    "test:live": "node scripts/live-test.mjs",
+    "kolla-bygget": "wrangler deploy --dry-run",
+    "nyckel": "node scripts/lagg-in-nyckel.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261110.1",
+    "@types/node": "^26.6.6",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0",
+    "wrangler": "^4.160.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261110.1": true
+  }
+}
